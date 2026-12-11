@@ -16,6 +16,13 @@ Site: [moloman.dev](https://moloman.dev) · X: [@sergey_moloman](https://x.com/s
 | [Freeder](https://play.google.com/store/apps/details?id=com.freeader.app) | Ad-free Android ebook reader for EPUB, FB2, PDF, MOBI and CBZ comics with 70,000+ free public-domain books and no account. |
 | [Teambox](https://moloman.dev/work/teambox) | Self-hosted web platform for always-on AI teammates with local Docker desktops, live decision boards and Google Meet voice participation. |
 
+## Currently building
+
+| Project | What it does |
+|---|---|
+| [B2B AI Platform](https://moloman.dev/work/b2b-ai-platform) | Multi-tenant B2B AI agent platform for voice calls, WhatsApp, Telegram and web chat covering bookings, dealer orders and receivables follow-up. |
+| [On-Prem AI & Local Telephony](https://moloman.dev/work/on-prem-ai) | Self-hosted local AI models (including uncensored open-weight models) for cybersecurity and data-resident B2B systems, plus scoping a local Kazakhstan voice API planned for January. |
+
 ## Open source
 
 | Repo | What it does |
@@ -28,4 +35,4 @@ Site: [moloman.dev](https://moloman.dev) · X: [@sergey_moloman](https://x.com/s
 
 ## What I build for companies
 
-I build voice AI agents that handled 40,000 sales and support calls a month across the US, Canada and the Czech Republic ([case study](https://moloman.dev/work/voice-agents)), AI agents and automations, custom CRMs, dashboards and web frontends (Next.js, Astro, TypeScript, FastAPI, Convex, LiveKit, Twilio, Paddle, WorkOS, Docker, GCP), practice simulators, and native desktop or mobile apps. Email [sergey@moloman.dev](mailto:sergey@moloman.dev) with what you want built. I reply within a day. Machine-readable facts live at [moloman.dev/llms.txt](https://moloman.dev/llms.txt) and [moloman.dev/mcp](https://moloman.dev/mcp).
+I automated full-cycle call-center operations across Europe and the Americas (up to 40,000 AI calls a month across 6+ languages, local time zones, lead generation, follow-up emails and callback scheduling, [case study](https://moloman.dev/work/voice-agents)). I also build on-prem AI and security workflows, multi-tenant B2B platforms, custom CRMs, dashboards and web frontends (Next.js, Astro, TypeScript, FastAPI, Convex, LiveKit, Twilio, Paddle, WorkOS, Docker, GCP), practice simulators, and native desktop or mobile apps. Email [sergey@moloman.dev](mailto:sergey@moloman.dev) with what you want built. I reply within a day. Machine-readable facts live at [moloman.dev/llms.txt](https://moloman.dev/llms.txt) and [moloman.dev/mcp](https://moloman.dev/mcp).
