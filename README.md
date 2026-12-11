@@ -22,7 +22,7 @@ Site: [moloman.dev](https://moloman.dev) · X: [@sergey_moloman](https://x.com/s
 |---|---|---|
 | [AI agent platform](https://moloman.dev/work/b2b-ai-platform) | 2026 · NDA | Multi-tenant platform for voice calls, WhatsApp, Telegram and web chat covering bookings, dealer orders and receivables follow-up. |
 | [On-prem security AI](https://moloman.dev/work/on-prem-ai) | 2026 · NDA | Self-hosted open-weight and uncensored AI models on local GPU hardware for cybersecurity workflows and data-resident B2B systems. |
-| [Regional voice API](https://moloman.dev/work/regional-voice-api) | Planned Jan 2027 · NDA | Programmable telephony and voice API platform (a regional Twilio alternative) for Kazakhstan or Uzbekistan, in pre-launch discussions (unsigned). |
+| [Regional voice API](https://moloman.dev/work/regional-voice-api) | Planned Jan 2027 · NDA | Programmable telephony and voice API platform (a regional Twilio alternative) for Central Asia, in pre-launch discussions (unsigned). |
 
 ## Open source
 
