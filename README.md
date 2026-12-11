@@ -14,7 +14,6 @@ Site: [moloman.dev](https://moloman.dev) · X: [@sergey_moloman](https://x.com/s
 | [co-od](https://co-od.dev) | 2026 | Mac workspace with an open-source CLI where teams and coding agents share rooms, tasks and code review. |
 | [Brow](https://getbrow.app) | 2026 | MacBook notch utility that surfaces coding-agent permission prompts so you approve them without switching terminals. |
 | [Freeder](https://play.google.com/store/apps/details?id=com.freeader.app) | 2026 | Ad-free Android ebook reader for EPUB, FB2, PDF, MOBI and CBZ comics with 70,000+ free public-domain books and no account. |
-| [Teambox](https://moloman.dev/work/teambox) | 2026 | Self-hosted web platform for always-on AI teammates with local Docker desktops, live decision boards and Google Meet voice participation. |
 
 ## Building
 
