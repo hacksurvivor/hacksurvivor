@@ -29,10 +29,7 @@ Site: [moloman.dev](https://moloman.dev) · X: [@sergey_moloman](https://x.com/s
 | Repo | When | What it does |
 |---|---|---|
 | [Pathmark](https://github.com/hacksurvivor/pathmark) | 2026 | Local-first shared memory MCP server and CLI for Claude Code, Codex, Cursor, Gemini CLI and Antigravity (TypeScript, npm). |
-| [ai-sec](https://github.com/hacksurvivor/ai-sec) | 2023-2024 | Keyless-by-default LLM security gateway and operator CLI with allow, review and block rules (TypeScript, open-sourced in 2026). |
-| [Burnmeter](https://github.com/hacksurvivor/burnmeter) | 2026 | Desktop panel tracking Claude and Codex subscription usage limits across macOS, Linux and Windows (Tauri, TypeScript). |
 | [Dragoman](https://github.com/hacksurvivor/dragoman) | 2026 | Localization plugin for web, React Native and Apple apps that checks every locale for missing keys, placeholders and plurals (Python). |
-| [claude-mods](https://github.com/hacksurvivor/claude-mods) | 2026 | Seven open-source mods for Claude Code, including Nightshift, Grudge, Third eye and Bouncer (TypeScript). |
 
 ## What I build for companies
 
